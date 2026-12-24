@@ -14055,8 +14055,8 @@ timestamp,source,category,price_type,item,buy,sell,currency,unit,status,last_che
 2026-12-22T08:52:36+07:00,giavang.org,gold,retail,Phú Quý Hà Nội Nhẫn tròn Phú Quý (24K 999.9),130500000,134000000,VND,luong,ok,2026-12-22T08:52:36+07:00,2026-12-22T08:50:03+07:00,,,,
 2026-12-22T08:52:36+07:00,giavang.org,gold,retail,Phú Quý Hà Nội Phú Quý 1 Lượng 999.9,130500000,134000000,VND,luong,ok,2026-12-22T08:52:36+07:00,2026-12-22T08:50:03+07:00,,,,
 2026-12-22T08:52:36+07:00,giavang.org,gold,retail,Phú Quý Hà Nội Phú Quý 1 Lượng 99.9,130400000,133900000,VND,luong,ok,2026-12-22T08:52:36+07:00,2026-12-22T08:50:03+07:00,,,,
-2026-12-22T08:52:36+07:00,giavang.org,gold,retail,Phú Quý Hà Nội Vàng 999.9 phi SJC,116500000,,VND,luong,partial,2026-12-24T10:42:51+07:00,2026-12-24T10:40:05+07:00,,,,
-2026-12-22T08:52:36+07:00,giavang.org,gold,retail,Phú Quý Hà Nội Vàng 999.0 phi SJC,116000000,,VND,luong,partial,2026-12-24T10:42:51+07:00,2026-12-24T10:40:05+07:00,,,,
+2026-12-22T08:52:36+07:00,giavang.org,gold,retail,Phú Quý Hà Nội Vàng 999.9 phi SJC,116500000,,VND,luong,partial,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
+2026-12-22T08:52:36+07:00,giavang.org,gold,retail,Phú Quý Hà Nội Vàng 999.0 phi SJC,116000000,,VND,luong,partial,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
 2026-12-22T08:52:36+07:00,Vietcombank,fx,cash,EUR,27256.67,28693.9,VND,1 EUR,ok,2026-12-22T08:52:36+07:00,2026-12-22T07:44:52+07:00,,,,
 2026-12-22T08:52:36+07:00,Vietcombank,fx,transfer,EUR,27531.99,28693.9,VND,1 EUR,ok,2026-12-22T08:52:36+07:00,2026-12-22T07:44:52+07:00,,,,
 2026-12-22T08:52:36+07:00,Vietcombank,fx,cash,GBP,32528.62,33909.75,VND,1 GBP,ok,2026-12-22T08:52:36+07:00,2026-12-22T07:44:52+07:00,,,,
@@ -14147,7 +14147,7 @@ timestamp,source,category,price_type,item,buy,sell,currency,unit,status,last_che
 2026-12-22T10:54:22+07:00,giavang.org,gold,retail,BTMC VRTL Vàng miếng 999.9 (24k),130000000,134000000,VND,luong,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:40:03+07:00,,,,
 2026-12-22T10:54:22+07:00,giavang.org,gold,retail,BTMC VRTL Nhẫn tròn trơn 999.9 (24k),130000000,134000000,VND,luong,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:40:03+07:00,,,,
 2026-12-22T10:54:22+07:00,giavang.org,gold,retail,BTMC Vàng SJC Vàng miếng 999.9 (24k),130000000,134500000,VND,luong,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:40:03+07:00,,,,
-2026-12-22T10:54:22+07:00,giavang.org,gold,retail,BTMC Vàng Thị Trường Vàng 999.9 (24k),112000000,,VND,luong,partial,2026-12-24T10:42:51+07:00,2026-12-24T10:40:03+07:00,,,,
+2026-12-22T10:54:22+07:00,giavang.org,gold,retail,BTMC Vàng Thị Trường Vàng 999.9 (24k),112000000,,VND,luong,partial,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
 2026-12-22T10:54:22+07:00,giavang.org,gold,retail,"BTMH Vàng nguyên liệu 999,9",117500000,,VND,luong,partial,2026-12-22T16:34:52+07:00,2026-12-22T16:30:04+07:00,,,,
 2026-12-22T10:54:22+07:00,giavang.org,gold,retail,BTMH Vàng nguyên liệu 99.9,117000000,,VND,luong,partial,2026-12-22T16:34:52+07:00,2026-12-22T16:30:04+07:00,,,,
 2026-12-22T10:54:22+07:00,giavang.org,gold,retail,BTMH Nhẫn tròn 999.9 BTMH,129000000,,VND,luong,partial,2026-12-24T10:42:51+07:00,2026-12-24T10:40:04+07:00,,,,
@@ -14227,8 +14227,8 @@ timestamp,source,category,price_type,item,buy,sell,currency,unit,status,last_che
 2026-12-22T10:54:22+07:00,feed (từ vietcap.com.vn),stock,foreign_room_avg,PNJ NN FOL bình quân 12 tháng %,49.26,49.26,,%,ok,2026-12-22T10:54:22+07:00,,,,,
 2026-12-22T16:34:52+07:00,giavang.org,gold,retail,PNJ Giá vàng nguyên liệu mua ngoài,117500000,,VND,luong,partial,2026-12-24T07:18:32+07:00,2026-12-24T07:15:03+07:00,,,,
 2026-12-22T16:34:52+07:00,giavang.org,gold,retail,DOJI Hà Nội Nhẫn tròn 999 Hưng Thịnh Vượng,129800000,133800000,VND,luong,ok,2026-12-24T07:18:32+07:00,2026-12-24T07:00:24+07:00,,,,
-2026-12-22T16:34:52+07:00,giavang.org,gold,retail,DOJI Hà Nội Nguyên liệu 99.99,118000000,120000000,VND,luong,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:00:16+07:00,,,,
-2026-12-22T16:34:52+07:00,giavang.org,gold,retail,DOJI Hà Nội Nguyên liệu 99.9,117500000,119500000,VND,luong,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:00:16+07:00,,,,
+2026-12-22T16:34:52+07:00,giavang.org,gold,retail,DOJI Hà Nội Nguyên liệu 99.99,118000000,120000000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:00:21+07:00,,,,
+2026-12-22T16:34:52+07:00,giavang.org,gold,retail,DOJI Hà Nội Nguyên liệu 99.9,117500000,119500000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:00:21+07:00,,,,
 2026-12-22T16:34:52+07:00,gold-api.com,gold,spot,XAU,3592.75,3592.75,USD,troy_oz,ok,2026-12-22T16:34:52+07:00,2026-12-22T16:35:06+07:00,111417667,111417667,VND/luong,25722
 2026-12-22T16:34:52+07:00,gold-api.com,silver,spot,XAG,41.32,41.32,USD,troy_oz,ok,2026-12-22T16:34:52+07:00,2026-12-22T16:35:05+07:00,1281408,1281408,VND/luong,25722
 2026-12-22T16:34:52+07:00,vietcap.com.vn,stock,session,PNJ cao nhất,14200,14200,VND,1 cp,ok,2026-12-23T06:51:35+07:00,2026-12-22T07:00:00+07:00,14200,14200,VND/cp,1
@@ -14264,8 +14264,8 @@ timestamp,source,category,price_type,item,buy,sell,currency,unit,status,last_che
 2026-12-22T16:34:52+07:00,finance.yahoo.com,stock,peer_session,TITAN.NS Titan đóng cửa,4771.2,4771.2,INR,1 cp,ok,2026-12-22T16:34:52+07:00,2026-12-22T16:35:12+07:00,1349432,1349432,VND/cp,282.83
 2026-12-22T16:34:52+07:00,finance.yahoo.com,stock,peer_session,TITAN.NS Titan khối lượng,1089383,1089383,,cp,ok,2026-12-22T16:34:52+07:00,2026-12-22T16:35:12+07:00,,,,
 2026-12-22T16:34:52+07:00,feed (từ vietcap.com.vn),stock,foreign_room_avg,PNJ NN FOL bình quân 12 tháng %,49.27,49.27,,%,ok,2026-12-22T18:31:05+07:00,,,,,
-2026-12-22T18:31:05+07:00,giavang.org,gold,retail,"BTMH Vàng nguyên liệu 999,9",117000000,,VND,luong,partial,2026-12-24T10:42:51+07:00,2026-12-24T10:40:04+07:00,,,,
-2026-12-22T18:31:05+07:00,giavang.org,gold,retail,BTMH Vàng nguyên liệu 99.9,116500000,,VND,luong,partial,2026-12-24T10:42:51+07:00,2026-12-24T10:40:04+07:00,,,,
+2026-12-22T18:31:05+07:00,giavang.org,gold,retail,"BTMH Vàng nguyên liệu 999,9",117000000,,VND,luong,partial,2026-12-24T14:24:17+07:00,2026-12-24T14:20:05+07:00,,,,
+2026-12-22T18:31:05+07:00,giavang.org,gold,retail,BTMH Vàng nguyên liệu 99.9,116500000,,VND,luong,partial,2026-12-24T14:24:17+07:00,2026-12-24T14:20:05+07:00,,,,
 2026-12-22T18:31:05+07:00,Vietcombank,fx,cash,USD,25860,26270,VND,1 USD,ok,2026-12-23T06:51:35+07:00,2026-12-22T23:00:00+07:00,,,,
 2026-12-22T18:31:05+07:00,Vietcombank,fx,transfer,USD,25890,26270,VND,1 USD,ok,2026-12-23T06:51:35+07:00,2026-12-22T23:00:00+07:00,,,,
 2026-12-22T18:31:05+07:00,Vietcombank,fx,cash,EUR,27216.69,28651.93,VND,1 EUR,ok,2026-12-23T06:51:35+07:00,2026-12-22T23:00:00+07:00,,,,
@@ -14642,7 +14642,7 @@ timestamp,source,category,price_type,item,buy,sell,currency,unit,status,last_che
 2026-12-24T01:13:33+07:00,finance.yahoo.com,stock,peer_session,PNDORA.CO Pandora đóng cửa,910.8,910.8,DKK,1 cp,ok,2026-12-24T02:57:02+07:00,2026-12-23T22:59:39+07:00,3346870,3346870,VND/cp,3674.65
 2026-12-24T01:13:33+07:00,finance.yahoo.com,stock,peer_session,PNDORA.CO Pandora khối lượng,139691,139691,,cp,ok,2026-12-24T02:57:02+07:00,2026-12-23T22:59:39+07:00,,,,
 2026-12-24T01:13:33+07:00,feed (từ vietcap.com.vn),stock,foreign_room_avg,PNJ NN FOL bình quân 12 tháng %,48.99,48.99,,%,ok,2026-12-24T10:42:51+07:00,,,,,
-2026-12-24T01:13:33+07:00,feed (từ vietcap.com.vn),stock,foreign_room_avg,PNJ NN FOL số phiên tính bình quân,39,39,,phiên,ok,2026-12-24T10:42:51+07:00,,,,,
+2026-12-24T01:13:33+07:00,feed (từ vietcap.com.vn),stock,foreign_room_avg,PNJ NN FOL số phiên tính bình quân,39,39,,phiên,ok,2026-12-24T14:24:17+07:00,,,,,
 2026-12-24T02:57:02+07:00,gold-api.com,gold,spot,XAU,3610.38,3610.38,USD,troy_oz,ok,2026-12-24T02:57:02+07:00,2026-12-24T02:57:09+07:00,111951347,111951347,VND/luong,25719
 2026-12-24T02:57:02+07:00,gold-api.com,silver,spot,XAG,41.75,41.75,USD,troy_oz,ok,2026-12-24T02:57:02+07:00,2026-12-24T02:57:08+07:00,1294592,1294592,VND/luong,25719
 2026-12-24T02:57:02+07:00,finance.yahoo.com,stock,peer_session,CFR.SW Richemont khối lượng,426544,426544,,cp,ok,2026-12-24T02:57:02+07:00,2026-12-23T23:31:44+07:00,,,,
@@ -14672,18 +14672,18 @@ timestamp,source,category,price_type,item,buy,sell,currency,unit,status,last_che
 2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session,600612.SS Lao Feng Xiang đóng cửa phiên trước,33.54,33.54,CNY,1 cp,ok,2026-12-24T07:18:32+07:00,2026-12-23T14:00:01+07:00,128693,128693,VND/cp,3836.99
 2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session,600612.SS Lao Feng Xiang khối lượng,1454433,1454433,,cp,ok,2026-12-24T07:18:32+07:00,2026-12-23T14:00:01+07:00,,,,
 2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session_date,600612.SS Lao Feng Xiang ngày phiên,20261223,20261223,,yyyymmdd,ok,2026-12-24T07:18:32+07:00,2026-12-23T14:00:01+07:00,,,,
-2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session,MC.PA LVMH đóng cửa,367.5,367.5,EUR,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-23T23:35:10+07:00,10140327,10140327,VND/cp,27592.73
-2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session,MC.PA LVMH đóng cửa phiên trước,369.8,369.8,EUR,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-23T23:35:10+07:00,10203790,10203790,VND/cp,27592.73
-2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session,MC.PA LVMH khối lượng,408942,408942,,cp,ok,2026-12-24T10:42:51+07:00,2026-12-23T23:35:10+07:00,,,,
-2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session_date,MC.PA LVMH ngày phiên,20261222,20261222,,yyyymmdd,ok,2026-12-24T10:42:51+07:00,2026-12-23T23:35:10+07:00,,,,
+2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session,MC.PA LVMH đóng cửa,367.5,367.5,EUR,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-23T23:35:10+07:00,10140327,10140327,VND/cp,27592.73
+2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session,MC.PA LVMH đóng cửa phiên trước,369.8,369.8,EUR,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-23T23:35:10+07:00,10203790,10203790,VND/cp,27592.73
+2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session,MC.PA LVMH khối lượng,408942,408942,,cp,ok,2026-12-24T14:24:17+07:00,2026-12-23T23:35:10+07:00,,,,
+2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session_date,MC.PA LVMH ngày phiên,20261222,20261222,,yyyymmdd,ok,2026-12-24T14:24:17+07:00,2026-12-23T23:35:10+07:00,,,,
 2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session,CFR.SW Richemont đóng cửa,166.2,166.2,CHF,1 cp,ok,2026-12-24T07:18:32+07:00,2026-12-23T23:31:44+07:00,4933089,4933089,VND/cp,29681.65
 2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session,CFR.SW Richemont đóng cửa phiên trước,166,166,CHF,1 cp,ok,2026-12-24T07:18:32+07:00,2026-12-23T23:31:44+07:00,4927153,4927153,VND/cp,29681.65
 2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session,CFR.SW Richemont khối lượng,501663,501663,,cp,ok,2026-12-24T07:18:32+07:00,2026-12-23T23:31:44+07:00,,,,
 2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session_date,CFR.SW Richemont ngày phiên,20261222,20261222,,yyyymmdd,ok,2026-12-24T07:18:32+07:00,2026-12-23T23:31:44+07:00,,,,
-2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session,PNDORA.CO Pandora đóng cửa,903.2,903.2,DKK,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-23T22:59:39+07:00,3318943,3318943,VND/cp,3674.65
-2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session,PNDORA.CO Pandora đóng cửa phiên trước,888.2,888.2,DKK,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-23T22:59:39+07:00,3263823,3263823,VND/cp,3674.65
-2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session,PNDORA.CO Pandora khối lượng,135803,135803,,cp,ok,2026-12-24T10:42:51+07:00,2026-12-23T22:59:39+07:00,,,,
-2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session_date,PNDORA.CO Pandora ngày phiên,20261222,20261222,,yyyymmdd,ok,2026-12-24T10:42:51+07:00,2026-12-23T22:59:39+07:00,,,,
+2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session,PNDORA.CO Pandora đóng cửa,903.2,903.2,DKK,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-23T22:59:39+07:00,3318943,3318943,VND/cp,3674.65
+2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session,PNDORA.CO Pandora đóng cửa phiên trước,888.2,888.2,DKK,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-23T22:59:39+07:00,3263823,3263823,VND/cp,3674.65
+2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session,PNDORA.CO Pandora khối lượng,135803,135803,,cp,ok,2026-12-24T14:24:17+07:00,2026-12-23T22:59:39+07:00,,,,
+2026-12-24T06:31:40+07:00,finance.yahoo.com,stock,peer_session_date,PNDORA.CO Pandora ngày phiên,20261222,20261222,,yyyymmdd,ok,2026-12-24T14:24:17+07:00,2026-12-23T22:59:39+07:00,,,,
 2026-12-24T07:18:32+07:00,gold-api.com,gold,spot,XAU,3618.87,3618.87,USD,troy_oz,ok,2026-12-24T07:18:32+07:00,2026-12-24T07:18:39+07:00,112214606,112214606,VND/luong,25719
 2026-12-24T07:18:32+07:00,gold-api.com,silver,spot,XAG,42.01,42.01,USD,troy_oz,ok,2026-12-24T07:18:32+07:00,2026-12-24T07:18:38+07:00,1302654,1302654,VND/luong,25719
 2026-12-24T10:42:51+07:00,vnappmob.com,gold,retail,SJC 1 chỉ,131100000,135130000,VND,luong,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:00:08+07:00,,,,
@@ -14699,9 +14699,9 @@ timestamp,source,category,price_type,item,buy,sell,currency,unit,status,last_che
 2026-12-24T10:42:51+07:00,giavang.org,gold,retail,PNJ Miền Tây SJC,131100000,135100000,VND,luong,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:40:05+07:00,,,,
 2026-12-24T10:42:51+07:00,giavang.org,gold,retail,PNJ Tây Nguyên SJC,131100000,135100000,VND,luong,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:40:05+07:00,,,,
 2026-12-24T10:42:51+07:00,giavang.org,gold,retail,PNJ Đông Nam Bộ SJC,131100000,135100000,VND,luong,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:40:05+07:00,,,,
-2026-12-24T10:42:51+07:00,giavang.org,gold,retail,PNJ Giá vàng nguyên liệu mua ngoài,118000000,,VND,luong,partial,2026-12-24T10:42:51+07:00,2026-12-24T10:40:05+07:00,,,,
+2026-12-24T10:42:51+07:00,giavang.org,gold,retail,PNJ Giá vàng nguyên liệu mua ngoài,118000000,,VND,luong,partial,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
 2026-12-24T10:42:51+07:00,giavang.org,gold,retail,DOJI Hà Nội SJC Lẻ,131100000,135100000,VND,luong,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:00:16+07:00,,,,
-2026-12-24T10:42:51+07:00,giavang.org,gold,retail,DOJI Hà Nội Nhẫn tròn 999 Hưng Thịnh Vượng,130000000,134000000,VND,luong,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:00:16+07:00,,,,
+2026-12-24T10:42:51+07:00,giavang.org,gold,retail,DOJI Hà Nội Nhẫn tròn 999 Hưng Thịnh Vượng,130000000,134000000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:00:21+07:00,,,,
 2026-12-24T10:42:51+07:00,giavang.org,gold,retail,BTMH Vàng miếng SJC (Cty CP BTMH),131100000,135100000,VND,luong,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:40:04+07:00,,,,
 2026-12-24T10:42:51+07:00,giavang.org,gold,retail,Phú Quý Hà Nội Vàng miếng SJC,130200000,134500000,VND,luong,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:40:05+07:00,,,,
 2026-12-24T10:42:51+07:00,giavang.org,gold,retail,Phú Quý Hà Nội Nhẫn tròn Phú Quý (24K 999.9),130200000,133700000,VND,luong,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:40:05+07:00,,,,
@@ -14747,46 +14747,136 @@ timestamp,source,category,price_type,item,buy,sell,currency,unit,status,last_che
 2026-12-24T10:42:51+07:00,Vietcombank,fx,transfer,SAR,6890.78,7187.45,VND,1 SAR,ok,2026-12-24T10:42:51+07:00,2026-12-24T09:10:53+07:00,,,,
 2026-12-24T10:42:51+07:00,Vietcombank,fx,cash,SEK,,2530.43,VND,1 SEK,partial,2026-12-24T10:42:51+07:00,2026-12-24T09:10:53+07:00,,,,
 2026-12-24T10:42:51+07:00,Vietcombank,fx,transfer,SEK,2427.46,2530.43,VND,1 SEK,ok,2026-12-24T10:42:51+07:00,2026-12-24T09:10:53+07:00,,,,
-2026-12-24T10:42:51+07:00,sbv.gov.vn,fx,central,USD,25713,25713,VND,1 USD,ok,2026-12-24T10:42:51+07:00,2026-12-24T00:00:00+07:00,,,,
+2026-12-24T10:42:51+07:00,sbv.gov.vn,fx,central,USD,25713,25713,VND,1 USD,ok,2026-12-24T14:24:17+07:00,2026-12-24T00:00:00+07:00,,,,
 2026-12-24T10:42:51+07:00,gold-api.com,gold,spot,XAU,3633.66,3633.66,USD,troy_oz,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:43:09+07:00,112646932,112646932,VND/luong,25713
 2026-12-24T10:42:51+07:00,gold-api.com,silver,spot,XAG,42.19,42.19,USD,troy_oz,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:43:08+07:00,1307930,1307930,VND/luong,25713
-2026-12-24T10:42:51+07:00,vietcap.com.vn,stock,session_date,PNJ ngày phiên,20261224,20261224,,yyyymmdd,ok,2026-12-24T10:42:51+07:00,2026-12-24T07:00:00+07:00,,,,
-2026-12-24T10:42:51+07:00,vietcap.com.vn,stock,session,PNJ mở cửa,12800,12800,VND,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T07:00:00+07:00,12800,12800,VND/cp,1
-2026-12-24T10:42:51+07:00,vietcap.com.vn,stock,session,PNJ cao nhất,13050,13050,VND,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T07:00:00+07:00,13050,13050,VND/cp,1
+2026-12-24T10:42:51+07:00,vietcap.com.vn,stock,session_date,PNJ ngày phiên,20261224,20261224,,yyyymmdd,ok,2026-12-24T14:24:17+07:00,2026-12-24T07:00:00+07:00,,,,
+2026-12-24T10:42:51+07:00,vietcap.com.vn,stock,session,PNJ mở cửa,12800,12800,VND,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T07:00:00+07:00,12800,12800,VND/cp,1
+2026-12-24T10:42:51+07:00,vietcap.com.vn,stock,session,PNJ cao nhất,13050,13050,VND,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T07:00:00+07:00,13050,13050,VND/cp,1
 2026-12-24T10:42:51+07:00,vietcap.com.vn,stock,session,PNJ thấp nhất,12500,12500,VND,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T07:00:00+07:00,12500,12500,VND/cp,1
 2026-12-24T10:42:51+07:00,vietcap.com.vn,stock,session,PNJ đóng cửa,12800,12800,VND,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T07:00:00+07:00,12800,12800,VND/cp,1
 2026-12-24T10:42:51+07:00,vietcap.com.vn,stock,session,PNJ KL khớp lệnh,1707100,1707100,,cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T07:00:00+07:00,,,,
-2026-12-24T10:42:51+07:00,vietcap.com.vn,stock,session_date,PNJ NN ngày phiên,20261224,20261224,,yyyymmdd,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:43:16+07:00,,,,
+2026-12-24T10:42:51+07:00,vietcap.com.vn,stock,session_date,PNJ NN ngày phiên,20261224,20261224,,yyyymmdd,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:24:36+07:00,,,,
 2026-12-24T10:42:51+07:00,vietcap.com.vn,stock,foreign,PNJ NN KL mua/bán,192500,373900,,cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:43:16+07:00,,,,
 2026-12-24T10:42:51+07:00,vietcap.com.vn,stock,foreign,PNJ NN GT mua/bán,2449450000,4814875000,VND,VND,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:43:16+07:00,,,,
 2026-12-24T10:42:51+07:00,vietcap.com.vn,stock,foreign_room,PNJ NN sở hữu %,21.47,21.47,,%,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:43:16+07:00,,,,
 2026-12-24T10:42:51+07:00,vietcap.com.vn,stock,foreign_room,PNJ NN FOL %,43.82,43.82,,%,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:43:16+07:00,,,,
 2026-12-24T10:42:51+07:00,vietcap.com.vn,stock,foreign_room,PNJ NN room còn lại,140917505,140917505,,cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:43:16+07:00,,,,
-2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,1929.HK Chow Tai Fook đóng cửa,11.77,11.77,HKD,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:28:07+07:00,38633,38633,VND/cp,3282.33
-2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,1929.HK Chow Tai Fook đóng cửa phiên trước,11.69,11.69,HKD,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:28:07+07:00,38370,38370,VND/cp,3282.33
+2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,1929.HK Chow Tai Fook đóng cửa,11.77,11.77,HKD,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T11:08:48+07:00,38633,38633,VND/cp,3282.33
+2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,1929.HK Chow Tai Fook đóng cửa phiên trước,11.69,11.69,HKD,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T11:08:48+07:00,38370,38370,VND/cp,3282.33
 2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,1929.HK Chow Tai Fook khối lượng,2149362,2149362,,cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:28:07+07:00,,,,
-2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session_date,1929.HK Chow Tai Fook ngày phiên,20261224,20261224,,yyyymmdd,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:28:07+07:00,,,,
+2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session_date,1929.HK Chow Tai Fook ngày phiên,20261224,20261224,,yyyymmdd,ok,2026-12-24T14:24:17+07:00,2026-12-24T11:08:48+07:00,,,,
 2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,0590.HK Luk Fook đóng cửa,18.65,18.65,HKD,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:26:48+07:00,61216,61216,VND/cp,3282.33
-2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,0590.HK Luk Fook đóng cửa phiên trước,18.79,18.79,HKD,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:26:48+07:00,61675,61675,VND/cp,3282.33
+2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,0590.HK Luk Fook đóng cửa phiên trước,18.79,18.79,HKD,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T11:08:48+07:00,61675,61675,VND/cp,3282.33
 2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,0590.HK Luk Fook khối lượng,245000,245000,,cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:26:48+07:00,,,,
-2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session_date,0590.HK Luk Fook ngày phiên,20261224,20261224,,yyyymmdd,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:26:48+07:00,,,,
+2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session_date,0590.HK Luk Fook ngày phiên,20261224,20261224,,yyyymmdd,ok,2026-12-24T14:24:17+07:00,2026-12-24T11:08:48+07:00,,,,
 2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,0116.HK Chow Sang Sang đóng cửa,12.83,12.83,HKD,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:24:42+07:00,42112,42112,VND/cp,3282.33
-2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,0116.HK Chow Sang Sang đóng cửa phiên trước,12.84,12.84,HKD,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:24:42+07:00,42145,42145,VND/cp,3282.33
+2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,0116.HK Chow Sang Sang đóng cửa phiên trước,12.84,12.84,HKD,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T11:08:48+07:00,42145,42145,VND/cp,3282.33
 2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,0116.HK Chow Sang Sang khối lượng,80000,80000,,cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:24:42+07:00,,,,
-2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session_date,0116.HK Chow Sang Sang ngày phiên,20261224,20261224,,yyyymmdd,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:24:42+07:00,,,,
+2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session_date,0116.HK Chow Sang Sang ngày phiên,20261224,20261224,,yyyymmdd,ok,2026-12-24T14:24:17+07:00,2026-12-24T11:08:48+07:00,,,,
 2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,6181.HK Laopu Gold đóng cửa,252.4,252.4,HKD,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:27:50+07:00,828461,828461,VND/cp,3282.33
-2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,6181.HK Laopu Gold đóng cửa phiên trước,252.2,252.2,HKD,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:27:50+07:00,827805,827805,VND/cp,3282.33
+2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,6181.HK Laopu Gold đóng cửa phiên trước,252.2,252.2,HKD,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T11:08:48+07:00,827805,827805,VND/cp,3282.33
 2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,6181.HK Laopu Gold khối lượng,117500,117500,,cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:27:50+07:00,,,,
-2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session_date,6181.HK Laopu Gold ngày phiên,20261224,20261224,,yyyymmdd,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:27:50+07:00,,,,
+2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session_date,6181.HK Laopu Gold ngày phiên,20261224,20261224,,yyyymmdd,ok,2026-12-24T14:24:17+07:00,2026-12-24T11:08:48+07:00,,,,
 2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,600612.SS Lao Feng Xiang đóng cửa,33.47,33.47,CNY,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:27:55+07:00,128618,128618,VND/cp,3842.8
-2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,600612.SS Lao Feng Xiang đóng cửa phiên trước,33.76,33.76,CNY,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:27:55+07:00,129733,129733,VND/cp,3842.8
+2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,600612.SS Lao Feng Xiang đóng cửa phiên trước,33.76,33.76,CNY,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:00:01+07:00,129733,129733,VND/cp,3842.8
 2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,600612.SS Lao Feng Xiang khối lượng,366400,366400,,cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:27:55+07:00,,,,
-2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session_date,600612.SS Lao Feng Xiang ngày phiên,20261224,20261224,,yyyymmdd,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:27:55+07:00,,,,
-2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,CFR.SW Richemont đóng cửa,167,167,CHF,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-23T23:31:44+07:00,4971741,4971741,VND/cp,29770.91
-2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,CFR.SW Richemont đóng cửa phiên trước,166.2,166.2,CHF,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-23T23:31:44+07:00,4947925,4947925,VND/cp,29770.91
-2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,CFR.SW Richemont khối lượng,426347,426347,,cp,ok,2026-12-24T10:42:51+07:00,2026-12-23T23:31:44+07:00,,,,
-2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session_date,CFR.SW Richemont ngày phiên,20261223,20261223,,yyyymmdd,ok,2026-12-24T10:42:51+07:00,2026-12-23T23:31:44+07:00,,,,
+2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session_date,600612.SS Lao Feng Xiang ngày phiên,20261224,20261224,,yyyymmdd,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:00:01+07:00,,,,
+2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,CFR.SW Richemont đóng cửa,167,167,CHF,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-23T23:31:44+07:00,4971741,4971741,VND/cp,29770.91
+2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,CFR.SW Richemont đóng cửa phiên trước,166.2,166.2,CHF,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-23T23:31:44+07:00,4947925,4947925,VND/cp,29770.91
+2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,CFR.SW Richemont khối lượng,426347,426347,,cp,ok,2026-12-24T14:24:17+07:00,2026-12-23T23:31:44+07:00,,,,
+2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session_date,CFR.SW Richemont ngày phiên,20261223,20261223,,yyyymmdd,ok,2026-12-24T14:24:17+07:00,2026-12-23T23:31:44+07:00,,,,
 2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,TITAN.NS Titan đóng cửa,4845,4845,INR,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:38:06+07:00,1362828,1362828,VND/cp,281.29
-2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,TITAN.NS Titan đóng cửa phiên trước,4845,4845,INR,1 cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:38:06+07:00,1362828,1362828,VND/cp,281.29
+2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,TITAN.NS Titan đóng cửa phiên trước,4845,4845,INR,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:24:36+07:00,1362828,1362828,VND/cp,281.29
 2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session,TITAN.NS Titan khối lượng,1099531,1099531,,cp,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:38:06+07:00,,,,
-2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session_date,TITAN.NS Titan ngày phiên,20261224,20261224,,yyyymmdd,ok,2026-12-24T10:42:51+07:00,2026-12-24T10:38:06+07:00,,,,
+2026-12-24T10:42:51+07:00,finance.yahoo.com,stock,peer_session_date,TITAN.NS Titan ngày phiên,20261224,20261224,,yyyymmdd,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:24:36+07:00,,,,
+2026-12-24T14:24:17+07:00,vnappmob.com,gold,retail,SJC 1 chỉ,131500000,135530000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:00:08+07:00,,,,
+2026-12-24T14:24:17+07:00,vnappmob.com,gold,retail,"SJC 1L, 10L, 1KG",131500000,135500000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:00:08+07:00,,,,
+2026-12-24T14:24:17+07:00,vnappmob.com,gold,retail,SJC 5 chỉ,131500000,135520000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:00:08+07:00,,,,
+2026-12-24T14:24:17+07:00,vnappmob.com,gold,retail,"SJC nhẫn 99,99% 1-5 chỉ",131300000,135300000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:00:08+07:00,,,,
+2026-12-24T14:24:17+07:00,vnappmob.com,gold,retail,SJC nữ trang 75%,91460111,101260111,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:00:08+07:00,,,,
+2026-12-24T14:24:17+07:00,vnappmob.com,gold,retail,SJC nữ trang 99%,126465347,133465347,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:00:08+07:00,,,,
+2026-12-24T14:24:17+07:00,vnappmob.com,gold,retail,"SJC nữ trang 99,99%",130800000,134800000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:00:08+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,PNJ TPHCM SJC,131500000,135500000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,PNJ Hà Nội SJC,131500000,135500000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,PNJ Đà Nẵng SJC,131500000,135500000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,PNJ Miền Tây SJC,131500000,135500000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,PNJ Tây Nguyên SJC,131500000,135500000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,PNJ Đông Nam Bộ SJC,131500000,135500000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,PNJ Giá vàng nữ trang Nhẫn Trơn PNJ 999.9,126000000,130500000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,PNJ Giá vàng nữ trang Vàng Kim Bảo 999.9,126000000,130500000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,PNJ Giá vàng nữ trang Vàng Phúc Lộc Tài 999.9,126000000,130500000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,DOJI Hà Nội SJC Lẻ,131500000,135500000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:00:21+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,BTMC VRTL Vàng miếng 999.9 (24k),130400000,134400000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,BTMC VRTL Nhẫn tròn trơn 999.9 (24k),130400000,134400000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,BTMC Vàng SJC Vàng miếng 999.9 (24k),130400000,135500000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,BTMH Vàng Kim Gia Bảo 24K (999.9),130400000,134400000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:20:05+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,BTMH Nhẫn tròn 999.9 BTMH,129400000,,VND,luong,partial,2026-12-24T14:24:17+07:00,2026-12-24T14:20:05+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,BTMH Nhẫn ép vỉ Vàng Rồng Thăng Long,130400000,,VND,luong,partial,2026-12-24T14:24:17+07:00,2026-12-24T14:20:05+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,BTMH Vàng miếng SJC (Cty CP BTMH),131500000,135500000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:20:05+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,Phú Quý Hà Nội Vàng miếng SJC,131000000,135500000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,Phú Quý Hà Nội Nhẫn tròn Phú Quý (24K 999.9),130500000,134000000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,Phú Quý Hà Nội Phú Quý 1 Lượng 999.9,130500000,134000000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
+2026-12-24T14:24:17+07:00,giavang.org,gold,retail,Phú Quý Hà Nội Phú Quý 1 Lượng 99.9,130400000,133900000,VND,luong,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:20:04+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,USD,25740,26150,VND,1 USD,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,USD,25770,26150,VND,1 USD,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,EUR,27025.6,28450.96,VND,1 EUR,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,EUR,27298.58,28450.96,VND,1 EUR,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,GBP,32287.04,33658.29,VND,1 GBP,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,GBP,32613.17,33658.29,VND,1 GBP,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,JPY,154.4,165.04,VND,1 JPY,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,JPY,155.96,165.04,VND,1 JPY,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,AUD,16474.89,17174.59,VND,1 AUD,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,AUD,16641.3,17174.59,VND,1 AUD,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,SGD,19453.69,20320.51,VND,1 SGD,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,SGD,19650.19,20320.51,VND,1 SGD,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,THB,673.58,780.17,VND,1 THB,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,THB,748.42,780.17,VND,1 THB,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,CAD,17626.5,18375.11,VND,1 CAD,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,CAD,17804.55,18375.11,VND,1 CAD,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,CHF,29290.44,30534.42,VND,1 CHF,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,CHF,29586.3,30534.42,VND,1 CHF,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,HKD,3219.31,3376.24,VND,1 HKD,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,HKD,3251.83,3376.24,VND,1 HKD,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,CNY,3786.4,3947.21,VND,1 CNY,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,CNY,3824.64,3947.21,VND,1 CNY,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,DKK,,3782.32,VND,1 DKK,partial,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,DKK,3642.95,3782.32,VND,1 DKK,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,INR,,290.06,VND,1 INR,partial,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,INR,278.08,290.06,VND,1 INR,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,KRW,16.8,20.25,VND,1 KRW,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,KRW,18.66,20.25,VND,1 KRW,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,KWD,,87298.39,VND,1 KWD,partial,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,KWD,83261.11,87298.39,VND,1 KWD,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,MYR,,6320.43,VND,1 MYR,partial,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,MYR,6185.73,6320.43,VND,1 MYR,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,NOK,,2667.18,VND,1 NOK,partial,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,NOK,2558.64,2667.18,VND,1 NOK,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,RUB,,332.41,VND,1 RUB,partial,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,RUB,300.28,332.41,VND,1 RUB,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,SAR,,7176.4,VND,1 SAR,partial,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,SAR,6880.17,7176.4,VND,1 SAR,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,cash,SEK,,2528.03,VND,1 SEK,partial,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,Vietcombank,fx,transfer,SEK,2425.15,2528.03,VND,1 SEK,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:12:07+07:00,,,,
+2026-12-24T14:24:17+07:00,gold-api.com,gold,spot,XAU,3651.83,3651.83,USD,troy_oz,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:24:10+07:00,113210219,113210219,VND/luong,25713
+2026-12-24T14:24:17+07:00,gold-api.com,silver,spot,XAG,42.52,42.52,USD,troy_oz,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:24:09+07:00,1318161,1318161,VND/luong,25713
+2026-12-24T14:24:17+07:00,vietcap.com.vn,stock,session,PNJ thấp nhất,11950,11950,VND,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T07:00:00+07:00,11950,11950,VND/cp,1
+2026-12-24T14:24:17+07:00,vietcap.com.vn,stock,session,PNJ đóng cửa,11950,11950,VND,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T07:00:00+07:00,11950,11950,VND/cp,1
+2026-12-24T14:24:17+07:00,vietcap.com.vn,stock,session,PNJ KL khớp lệnh,8652100,8652100,,cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T07:00:00+07:00,,,,
+2026-12-24T14:24:17+07:00,vietcap.com.vn,stock,foreign,PNJ NN KL mua/bán,1458600,897000,,cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:24:36+07:00,,,,
+2026-12-24T14:24:17+07:00,vietcap.com.vn,stock,foreign,PNJ NN GT mua/bán,17775570000,11312010000,VND,VND,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:24:36+07:00,,,,
+2026-12-24T14:24:17+07:00,vietcap.com.vn,stock,foreign_room,PNJ NN sở hữu %,21.74,21.74,,%,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:24:37+07:00,,,,
+2026-12-24T14:24:17+07:00,vietcap.com.vn,stock,foreign_room,PNJ NN FOL %,44.36,44.36,,%,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:24:37+07:00,,,,
+2026-12-24T14:24:17+07:00,vietcap.com.vn,stock,foreign_room,PNJ NN room còn lại,139563905,139563905,,cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:24:37+07:00,,,,
+2026-12-24T14:24:17+07:00,finance.yahoo.com,stock,peer_session,1929.HK Chow Tai Fook khối lượng,3048569,3048569,,cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T11:08:48+07:00,,,,
+2026-12-24T14:24:17+07:00,finance.yahoo.com,stock,peer_session,0590.HK Luk Fook đóng cửa,18.71,18.71,HKD,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T11:08:48+07:00,61416,61416,VND/cp,3282.5
+2026-12-24T14:24:17+07:00,finance.yahoo.com,stock,peer_session,0590.HK Luk Fook khối lượng,364000,364000,,cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T11:08:48+07:00,,,,
+2026-12-24T14:24:17+07:00,finance.yahoo.com,stock,peer_session,0116.HK Chow Sang Sang đóng cửa,12.8,12.8,HKD,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T11:08:48+07:00,42016,42016,VND/cp,3282.5
+2026-12-24T14:24:17+07:00,finance.yahoo.com,stock,peer_session,0116.HK Chow Sang Sang khối lượng,132000,132000,,cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T11:08:48+07:00,,,,
+2026-12-24T14:24:17+07:00,finance.yahoo.com,stock,peer_session,6181.HK Laopu Gold đóng cửa,253,253,HKD,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T11:08:48+07:00,830473,830473,VND/cp,3282.5
+2026-12-24T14:24:17+07:00,finance.yahoo.com,stock,peer_session,6181.HK Laopu Gold khối lượng,149000,149000,,cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T11:08:48+07:00,,,,
+2026-12-24T14:24:17+07:00,finance.yahoo.com,stock,peer_session,600612.SS Lao Feng Xiang đóng cửa,33.49,33.49,CNY,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:00:01+07:00,128901,128901,VND/cp,3848.95
+2026-12-24T14:24:17+07:00,finance.yahoo.com,stock,peer_session,600612.SS Lao Feng Xiang khối lượng,708580,708580,,cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:00:01+07:00,,,,
+2026-12-24T14:24:17+07:00,finance.yahoo.com,stock,peer_session,TITAN.NS Titan đóng cửa,4806,4806,INR,1 cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:24:36+07:00,1352251,1352251,VND/cp,281.37
+2026-12-24T14:24:17+07:00,finance.yahoo.com,stock,peer_session,TITAN.NS Titan khối lượng,210861,210861,,cp,ok,2026-12-24T14:24:17+07:00,2026-12-24T14:24:36+07:00,,,,
+2026-12-24T14:24:17+07:00,feed (từ vietcap.com.vn),stock,foreign_room_avg,PNJ NN FOL bình quân 12 tháng %,49,49,,%,ok,2026-12-24T14:24:17+07:00,,,,,
